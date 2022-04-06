@@ -49,6 +49,8 @@ __Please refer to the [tutorial vignette](https://raw.githack.com/ZJUFanLab/SpaT
 <img src='https://github.com/ZJUFanLab/SpaTalk/blob/main/img/st_gene_spot.png' width="60%" height="60%" align=center>
 </div>
 
+- __`plot_st_gene()`__ Point plot with spatial distribution of a gene
+
 <div align=center>
 <img src='https://github.com/ZJUFanLab/SpaTalk/blob/main/img/st_gene_cell.png' width="60%" height="60%" align=center>
 </div>
@@ -64,6 +66,8 @@ __Please refer to the [tutorial vignette](https://raw.githack.com/ZJUFanLab/SpaT
 <div align=center>
 <img src='https://github.com/ZJUFanLab/SpaTalk/blob/main/img/st_celltype_density.png' width="60%" height="60%" align=center>
 </div>
+
+- __`plot_st_celltype_density()`__ Plot spatial density of a single predicted cell type
 
 <div align=center>
 <img src='https://github.com/ZJUFanLab/SpaTalk/blob/main/img/st_celltype_raster.png' width="60%" height="60%" align=center>
