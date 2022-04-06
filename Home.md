@@ -40,51 +40,51 @@ __Please refer to the [tutorial vignette](https://raw.githack.com/ZJUFanLab/SpaT
 - __`plot_st_pie()`__ Plot scatterpie for spot-based ST data `SpaTalk` object
 
 <div align=center>
-<img src='https://github.com/ZJUFanLab/SpaTalk/blob/main/img/st_pie.svg' width="60%" height="60%" align=center>
+<img src='https://github.com/ZJUFanLab/SpaTalk/blob/main/img/st_pie.png' width="60%" height="60%" align=center>
 </div>
 
 - __`plot_st_gene()`__ Point plot with spatial distribution of a gene
 
 <div align=center>
-<img src='https://github.com/ZJUFanLab/SpaTalk/blob/main/img/st_gene_spot.svg' width="60%" height="60%" align=center>
+<img src='https://github.com/ZJUFanLab/SpaTalk/blob/main/img/st_gene_spot.png' width="60%" height="60%" align=center>
 </div>
 
 <div align=center>
-<img src='https://github.com/ZJUFanLab/SpaTalk/blob/main/img/st_gene_cell.svg' width="60%" height="60%" align=center>
+<img src='https://github.com/ZJUFanLab/SpaTalk/blob/main/img/st_gene_cell.png' width="60%" height="60%" align=center>
 </div>
 
 - __`plot_st_celltype()`__ Ponit plot with spatial distribution of a single predicted cell type
 
 <div align=center>
-<img src='https://github.com/ZJUFanLab/SpaTalk/blob/main/img/st_celltype.svg' width="60%" height="60%" align=center>
+<img src='https://github.com/ZJUFanLab/SpaTalk/blob/main/img/st_celltype.png' width="60%" height="60%" align=center>
 </div>
 
 - __`plot_st_celltype_density()`__ Plot spatial density of a single predicted cell type
 
 <div align=center>
-<img src='https://github.com/ZJUFanLab/SpaTalk/blob/main/img/st_celltype_density.svg' width="60%" height="60%" align=center>
+<img src='https://github.com/ZJUFanLab/SpaTalk/blob/main/img/st_celltype_density.png' width="60%" height="60%" align=center>
 </div>
 
 <div align=center>
-<img src='https://github.com/ZJUFanLab/SpaTalk/blob/main/img/st_celltype_raster.svg' width="60%" height="60%" align=center>
+<img src='https://github.com/ZJUFanLab/SpaTalk/blob/main/img/st_celltype_raster.png' width="60%" height="60%" align=center>
 </div>
 
 - __`plot_st_celltype_percent()`__ Ponit plot with spatial distribution of a single predicted cell type percent
 
 <div align=center>
-<img src='https://github.com/ZJUFanLab/SpaTalk/blob/main/img/st_celltype_percent.svg' width="60%" height="60%" align=center>
+<img src='https://github.com/ZJUFanLab/SpaTalk/blob/main/img/st_celltype_percent.png' width="60%" height="60%" align=center>
 </div>
 
 - __`plot_st_celltype_all()`__ Ponit plot with spatial distribution of all predicted cell types
 
 <div align=center>
-<img src='https://github.com/ZJUFanLab/SpaTalk/blob/main/img/st_celltype_all.svg' width="60%" height="60%" align=center>
+<img src='https://github.com/ZJUFanLab/SpaTalk/blob/main/img/st_celltype_all.png' width="60%" height="60%" align=center>
 </div>
 
 - __`plot_st_cor_heatmap()`__ Heatpmap of correlation between marker gene expression and cell type percent
 
 <div align=center>
-<img src='https://github.com/ZJUFanLab/SpaTalk/blob/main/img/cor_heatmap.svg' width="40%" height="40%" align=center>
+<img src='https://github.com/ZJUFanLab/SpaTalk/blob/main/img/cor_heatmap.png' width="40%" height="40%" align=center>
 </div>
 
 ### Visulization (cell-cell communications)
@@ -105,7 +105,7 @@ __Please refer to the [tutorial vignette](https://raw.githack.com/ZJUFanLab/SpaT
 - __`plot_lrpair_vln()`__ Violin plot spatial distance of LR pair between senders and receivers and between all cell-cell pairs
 
 <div align=center>
-<img src='https://github.com/ZJUFanLab/SpaTalk/blob/main/img/plot_lrpair_vln.svg' width="50%" height="50%" align=center>
+<img src='https://github.com/ZJUFanLab/SpaTalk/blob/main/img/plot_lrpair_vln.png' width="50%" height="50%" align=center>
 </div>
 
 - __`plot_lr_path()`__ Plot network with LR and downstream pathways
