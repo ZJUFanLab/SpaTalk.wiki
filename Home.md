@@ -36,7 +36,7 @@ __Please refer to the [tutorial vignette](https://raw.githack.com/ZJUFanLab/SpaT
 
 - __`set_expected_cell()`__ Set the expected cell for each spot.
 
-### [Visulization (cell types)](#Visulization)
+### [Visulization](#Visulization) (cell types)
 - __`plot_st_pie_generate()`__ Plot scatterpie for data generated from `generate_spot()`
 
 - __`plot_st_pie()`__ Plot scatterpie for spot-based ST data `SpaTalk` object
@@ -126,7 +126,7 @@ __Please refer to the [tutorial vignette](https://raw.githack.com/ZJUFanLab/SpaT
 <img src='https://github.com/ZJUFanLab/SpaTalk/blob/main/img/plot_path2gene.png' width="60%" height="60%" align=center>
 </div>
 
-### [Demo data](#Demo)
+### [Demo](#Demo) data
 - __`demo_st_data()`__ demo spot-based ST data
 
 - __`demo_st_meta()`__ demo spot-based ST meta
