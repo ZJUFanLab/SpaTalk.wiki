@@ -39,7 +39,7 @@ __Please refer to the [tutorial vignette](https://raw.githack.com/ZJUFanLab/SpaT
 ### Visulization (cell types)
 - __`plot_st_pie_generate()`__ Plot scatterpie for data generated from `generate_spot()`
 
-- __`set_expected_cell()`__ Plot scatterpie for spot-based ST data `SpaTalk` object
+- __`plot_st_pie()`__ Plot scatterpie for spot-based ST data `SpaTalk` object
 
 <div align=center>
 <img src='https://github.com/ZJUFanLab/SpaTalk/blob/main/img/st_pie.png' width="60%" height="60%" align=center>
