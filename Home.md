@@ -142,3 +142,5 @@ __Please refer to the [tutorial vignette](https://raw.githack.com/ZJUFanLab/SpaT
 - __`demo_lrpairs()`__ demo lrpairs
 
 - __`demo_pathways()`__ demo pathways
+
+- __`demo_dec_result()`__ demo dec_result
