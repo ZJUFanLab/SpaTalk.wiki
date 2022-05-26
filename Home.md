@@ -1,5 +1,5 @@
 ## SpaTalk functions
-SpaTalk package consists of five types of functions, namely the <a href="#Datasets">`Datasets`</a>, <a href="#Preprocessing">`Preprocessing`</a>, <a href="#Main">`Main`</a>, <a href="#Visulization">`Visulization`</a>, <a href="#Demo1">`Demo data`</a>.
+SpaTalk package consists of five types of functions, namely the <span id="#Datasets">`Datasets`</span >, <span id="#Preprocessing">`Preprocessing`</span >, <span id="#Main">`Main`</span>, <span id="#Visulization">`Visulization`</span>, <span id="#Demo">`Demo data`</span>.
 
 __Please refer to the [tutorial vignette](https://raw.githack.com/ZJUFanLab/SpaTalk/main/vignettes/tutorial.html) with demo data processing steps. Detailed functions see the [document](https://raw.githack.com/ZJUFanLab/SpaTalk/main/vignettes/SpaTalk.pdf)__
 
