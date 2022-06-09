@@ -96,10 +96,16 @@ __Please refer to the [tutorial vignette](https://raw.githack.com/ZJUFanLab/SpaT
 ### Visulization (cell-cell communications)
 - __`plot_ccdist()`__ Point plot with spatial distribution of celltype_sender and celltype_receiver
 
-- __`plot_cci_lrpairs()`__ Heatmap with LR pairs of celltype_sender and celltype_receiver
+- __`plot_cci_lrpairs(type = "sig")`__ Heatmap with LR pairs of celltype_sender and celltype_receiver
 
 <div align=center>
 <img src='https://github.com/ZJUFanLab/SpaTalk/blob/main/img/plot_cci_lrpairs.png' width="60%" height="60%" align=center>
+</div>
+
+- __`plot_cci_lrpairs(type = "number")`__ Heatmap with the number of spatial LRI pairs of celltype_sender and celltype_receiver
+
+<div align=center>
+<img src='https://github.com/ZJUFanLab/SpaTalk/blob/main/img/plot_cci_lrpairs_num.png' width="60%" height="60%" align=center>
 </div>
 
 - __`plot_lrpair()`__ Point plot with LR pair from celltype_sender to celltype_receiver
