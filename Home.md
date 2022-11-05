@@ -36,7 +36,7 @@ __Please refer to the [tutorial vignette](https://raw.githack.com/ZJUFanLab/SpaT
 
 - __`set_expected_cell()`__ Set the expected cell for each spot.
 
-### Visulization (cell types)
+### Visulization
 - __`plot_st_pie_generate()`__ Plot scatterpie for data generated from `generate_spot()`
 
 - __`plot_st_pie()`__ Plot scatterpie for spot-based ST data `SpaTalk` object
