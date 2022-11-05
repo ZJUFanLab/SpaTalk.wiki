@@ -1,9 +1,9 @@
 ## SpaTalk functions
-SpaTalk package consists of five types of functions, namely the <a href="#Datasets">`Datasets`</a>, <a href="#Preprocessing">`Preprocessing`</a>, <a href="#Main">`Main`</a>, <a href="#Visulization">`Visulization`</a>, <a href="#Demo">`Demo data`</a>.
+SpaTalk package consists of five types of functions, namely the [`Datasets`](#Datasets), [`Preprocessing`](#Preprocessing), [`Main`](#Main), [`Visulization`](#Visulization), [`Demo-data`](#Demo-data).
 
 __Please refer to the [tutorial vignette](https://raw.githack.com/ZJUFanLab/SpaTalk/main/vignettes/tutorial.html) with demo data processing steps. Detailed functions see the [document](https://raw.githack.com/ZJUFanLab/SpaTalk/main/vignettes/SpaTalk.pdf)__
 
-### [Datasets](#Datasets)
+### Datasets
 - __`geneinfo`__ Gene symbols of Human and Mouse updated on June 30, 2021 for revising count matrix
 
   - __[Use customed geneinfo]()__
@@ -16,14 +16,14 @@ __Please refer to the [tutorial vignette](https://raw.githack.com/ZJUFanLab/SpaT
 
   - __[Use customed pathways]()__
 
-### [Preprocessing](#Preprocessing)
+### Preprocessing
 - __`rev_gene()`__ Revise gene symbols
 
 - __`generate_spot()`__ Generate pseudo spot st_data with single-cell st_data
 
 - __`createSpaTalk()`__ Create SpaTalk object using spatial transcriptomics data
 
-### [Main](#Main)
+### Main
 - __`dec_celltype()`__ Identify the cellular composition with [non-negative regression]()
 
 - __`find_lr_path()`__ Find downstream targets and transcriptional factors for receptors
@@ -36,7 +36,7 @@ __Please refer to the [tutorial vignette](https://raw.githack.com/ZJUFanLab/SpaT
 
 - __`set_expected_cell()`__ Set the expected cell for each spot.
 
-### [Visulization](#Visulization) (cell types)
+### Visulization (cell types)
 - __`plot_st_pie_generate()`__ Plot scatterpie for data generated from `generate_spot()`
 
 - __`plot_st_pie()`__ Plot scatterpie for spot-based ST data `SpaTalk` object
@@ -132,7 +132,7 @@ __Please refer to the [tutorial vignette](https://raw.githack.com/ZJUFanLab/SpaT
 <img src='https://github.com/ZJUFanLab/SpaTalk/blob/main/img/plot_path2gene.png' width="60%" height="60%" align=center>
 </div>
 
-### [Demo data](#Demo)
+### Demo-data
 - __`demo_st_data()`__ demo spot-based ST data
 
 - __`demo_st_meta()`__ demo spot-based ST meta
