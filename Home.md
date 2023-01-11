@@ -1,7 +1,7 @@
 ## SpaTalk functions
 SpaTalk package consists of five types of functions, namely the [`Datasets`](#Datasets), [`Preprocessing`](#Preprocessing), [`Main`](#Main), [`Visulization`](#Visulization), [`Demo-data`](#Demo-data).
 
-__Please refer to the [tutorial vignette](https://raw.githack.com/ZJUFanLab/SpaTalk/main/vignettes/tutorial.html) with demo data processing steps. Detailed functions see the [document](https://raw.githack.com/ZJUFanLab/SpaTalk/main/vignettes/SpaTalk.pdf)__
+__Please refer to the [tutorial vignette](https://raw.githack.com/shaoxin0801/Cell-cell-communication/main/method/tutorial.html) with demo data processing steps. Detailed functions see the [document](https://raw.githack.com/ZJUFanLab/SpaTalk/main/vignettes/SpaTalk.pdf)__
 
 ### Datasets
 - __`geneinfo`__ Gene symbols of Human and Mouse updated on June 30, 2021 for revising count matrix
