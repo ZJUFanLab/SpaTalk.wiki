@@ -24,7 +24,7 @@ __Please refer to the [tutorial vignette](https://raw.githack.com/shaoxin0801/Ce
 - __`createSpaTalk()`__ Create SpaTalk object using spatial transcriptomics data
 
 ### Main
-- __`dec_celltype()`__ Identify the cellular composition with [non-negative regression]()
+- __`dec_celltype()`__ Identify the cellular composition with [non-negative regression](https://github.com/linxihui/NNLM)
 
 - __`find_lr_path()`__ Find downstream targets and transcriptional factors for receptors
 
