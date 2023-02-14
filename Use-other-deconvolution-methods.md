@@ -35,6 +35,19 @@ obj <- dec_celltype(obj, ..., method = 7, env = "cell2location")
 ```
 
 - Use the result of other methods directly
+
+❗️❗️❗️ Please check the `colnames`and `rownames` of `result` first!
+```
+# rownames of result
+all(rownames(result) == colnames(obj@data$rawdata))
+# if not true, then run
+rownames(result) <- colnames(obj@data$rawdata)
+
+# colnames of result
+all(colnames (result) %in% sc_celltype)
+# if not true, then please make them same!
+```
+then run
 ```
 # result must be a matrix
 obj <- dec_celltype(obj, ..., dec_result = result)
